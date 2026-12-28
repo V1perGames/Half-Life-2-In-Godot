@@ -25,3 +25,5 @@ Expect bugs, missing features, visual inconsistencies, and frequent changes. Thi
 
 ### 📌 Disclaimer
 This is an unofficial community project and is not affiliated with or endorsed by Valve Corporation. Half-Life 2 and its associated assets are the property of their respective owners.
+
+If ValveSoftware wishes for me to take it down, Contact me at https://www.instagram.com/v1perinsta/

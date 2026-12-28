@@ -4,7 +4,7 @@
 
 # Half-Life 2: Enhanced
 
-A community-made Half-Life 2 project built in **Godot Engine**, focused on bringing improved visuals and atmosphere to the classic game.
+A community-made Half-Life 2 project built in **Godot Engine**, focused on bringing improved visuals and atmosphere to the classic game, It works similarly to a mount like the way S&Box does it, You need to have Half-Life 2 installed on your machine specifically the latest version. 
 
 ### ✨ Features & Goals
 - Enhanced lighting and shadows

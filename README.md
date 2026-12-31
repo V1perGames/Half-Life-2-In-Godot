@@ -24,6 +24,6 @@ This project is currently in **early access** and is still under active developm
 Expect bugs, missing features, visual inconsistencies, and frequent changes. Things may not work perfectly yet!
 
 ### 📌 Disclaimer
-This is an unofficial community project and is not affiliated with or endorsed by Valve Corporation. Half-Life 2 and its associated assets are the property of their respective owners.
+This is an unofficial community project and is not affiliated with or endorsed by Valve Corporation. Half-Life 2 and its associated assets are the property of their respective owners. This project was also possible with the use of AI, So if you don't like AI then ignore this project.
 
 If ValveSoftware wishes for me to take it down, Contact me at https://www.instagram.com/v1perinsta/
